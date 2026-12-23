@@ -71,3 +71,4 @@ main .faq-static{max-width:none}
 .heart{display:inline-block;width:16px;height:16px;color:#E11D48;animation:beat 1.3s infinite}
 @keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.25)}30%{transform:scale(1)}45%{transform:scale(1.18)}60%{transform:scale(1)}}
 @media (prefers-reduced-motion:reduce){.heart{animation:none}}
+.calc table{min-width:0}
