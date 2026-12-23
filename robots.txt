@@ -1,5 +1,5 @@
 # robots.txt — dominicanrealestatetour.com
-# Managed by Eye To Ad Media | sales@eyetoad.com
+# Published by Eye To Ad Media
 
 User-agent: Googlebot
 Allow: /
