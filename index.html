@@ -1048,11 +1048,16 @@
 .heart{display:inline-block;width:16px;height:16px;color:#E11D48;animation:beat 1.3s infinite}
 @keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.25)}30%{transform:scale(1)}45%{transform:scale(1.18)}60%{transform:scale(1)}}
 @media (prefers-reduced-motion:reduce){.heart{animation:none}}
-  </style>
+  .section-label{color:#1f6f42}h2 em{color:#94731f}footer{color:rgba(255,255,255,.82)}.powered-by{color:rgba(255,255,255,.62)}.footer-bottom a{text-decoration:underline}.regions-section .section-label,.regions-section h2 em{color:var(--gold-light)}</style>
 <!-- GA4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-EQZDCLR1SN"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EQZDCLR1SN');</script>
 <script>(function(){function s(n,p){try{gtag('event',n,p)}catch(e){}}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a)s('phone_click',{phone_number:a.getAttribute('href').slice(4),link_text:(a.textContent||'').trim().slice(0,60)})},true);document.addEventListener('submit',function(e){var f=e.target;if(!f||f.getAttribute('role')==='search'||/search/i.test(f.id+' '+f.className+' '+(f.action||'')))return;var id=f.id||f.getAttribute('name')||f.className||'form';if(/estimat|calc/i.test(id+' '+(f.action||'')))s('estimator_use',{form_id:id});s('generate_lead',{form_id:id})},true);window.etAB=function(n,v){var k='etab_'+n,x;try{x=localStorage.getItem(k)}catch(e){}if(!x||v.indexOf(x)<0){x=v[Math.floor(Math.random()*v.length)];try{localStorage.setItem(k,x)}catch(e){}}s('ab_view',{experiment:n,variant:x});try{gtag('set','user_properties',{['ab_'+n]:x})}catch(e){}document.documentElement.setAttribute('data-ab-'+n,x);return x}})();</script>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<link rel="manifest" href="/site.webmanifest">
+<script src="/install.js" defer></script>
+<script src="/lead-send.js" defer></script>
 </head>
 <body>
 
@@ -1323,7 +1328,7 @@
           <div class="quiz-step" id="step-6">
             <h4>Where Should We Send Our Reply?</h4>
             <p class="step-sub">We may share your answers with a local real-estate professional so they can help you. Check any professional's license and references yourself before you hire them or pay.</p>
-            <!-- honeypot -->
+            
             <div class="hp-field" aria-hidden="true">
               <input type="text" name="_honey" id="hp-website" tabindex="-1" autocomplete="off" />
             </div>
@@ -1706,7 +1711,8 @@
         Published by <a href="https://www.eyetoad.com" target="_blank" rel="noopener nofollow">Eye To Ad Media</a>
       </div>
     </div>
-  </footer>
+  <div class="site-util" style="padding:14px 16px;text-align:center;font-size:14px;line-height:1.6"><a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/privacy/">Privacy</a> &middot; <a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/accessibility/">Accessibility</a></div>
+</footer>
 
   <!-- ═══════════════════════════════════ -->
   <!-- JSON-LD SCHEMA                    -->
@@ -1983,7 +1989,7 @@
       if (btn) btn.disabled = true;
       say('Sending...');
       const addr = atob('aW5mbw==') + String.fromCharCode(64) + atob('ZXlldG9hZC5jb20=');
-      fetch('https://formsubmit.co/ajax/' + addr, { method: 'POST', headers: { Accept: 'application/json' }, body: fd })
+      fetch('https://clients.eyetoad.com/lead/send.php', { method: 'POST', headers: { Accept: 'application/json' }, body: fd })
         .then(r => { if (!r.ok) throw new Error('http'); return r.json(); })
         .then(d => {
           if (d && String(d.success) === 'false') throw new Error('fs');
